@@ -8,8 +8,11 @@ From inside this folder run `npx vercel --prod`, or push the folder to GitHub an
 ## Change things
 Edit `config.js`: WhatsApp number, phone, opening date, map link, dishes and prices. Then deploy again.
 
-## After the first deploy
-In `index.html`, change `img/share.jpg` in the `og:image` line to the full address, for example `https://your-site.vercel.app/img/share.jpg`. WhatsApp needs this to show the preview picture.
+## Bookings
+`booking: true` in `config.js` shows the Book page. `false` hides it.
+
+## If you move to segzah.com
+Change the address in the `og:image` line of `index.html`.
 
 ## Before the real launch
 - [ ] Change `whatsapp` in `config.js` to Segzah's number

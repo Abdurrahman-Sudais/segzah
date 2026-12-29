@@ -16,6 +16,9 @@ window.SEGZAH = {
   // Shows the small "Sample design" note on the Visit page. Set to false at launch.
   sample: true,
 
+  // true shows the Book page. false hides it.
+  booking: true,
+
   // price: a number in naira, such as 3500. Leave it as null to hide it.
   // photo: a file in the img folder. Each dish needs photo.webp and photo-small.webp.
   dishes: [
